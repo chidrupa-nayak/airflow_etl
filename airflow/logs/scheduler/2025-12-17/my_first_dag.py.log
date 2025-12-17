@@ -1,0 +1,50 @@
+[2025-12-17T04:24:59.911+0000] {processor.py:157} INFO - Started process (PID=64) to work on /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:24:59.941+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/my_first_dag.py for tasks to queue
+[2025-12-17T04:24:59.996+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:24:59.996+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:25:00.323+0000] {processor.py:839} INFO - DAG(s) dict_keys(['etl_dag']) retrieved from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:25:02.375+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:02.375+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-12-17T04:25:02.571+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:02.571+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-12-17T04:25:02.624+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:02.623+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-12-17T04:25:02.625+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:02.625+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-12-17T04:25:02.737+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:02.737+0000] {dag.py:2963} INFO - Creating ORM DAG for etl_dag
+[2025-12-17T04:25:02.820+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:02.820+0000] {dag.py:3722} INFO - Setting next_dagrun for etl_dag to 2025-12-16T00:00:00+00:00, run_after=2025-12-17T00:00:00+00:00
+[2025-12-17T04:25:02.914+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/my_first_dag.py took 3.039 seconds
+[2025-12-17T04:25:33.455+0000] {processor.py:157} INFO - Started process (PID=78) to work on /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:25:33.466+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/my_first_dag.py for tasks to queue
+[2025-12-17T04:25:33.487+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:33.487+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:25:33.601+0000] {processor.py:839} INFO - DAG(s) dict_keys(['etl_dag']) retrieved from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:25:33.770+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:33.770+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-12-17T04:25:33.895+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:25:33.895+0000] {dag.py:3722} INFO - Setting next_dagrun for etl_dag to 2025-12-16T00:00:00+00:00, run_after=2025-12-17T00:00:00+00:00
+[2025-12-17T04:25:33.972+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/my_first_dag.py took 0.635 seconds
+[2025-12-17T04:32:25.346+0000] {processor.py:157} INFO - Started process (PID=71) to work on /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:32:25.384+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/my_first_dag.py for tasks to queue
+[2025-12-17T04:32:25.435+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:25.434+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:32:25.898+0000] {processor.py:839} INFO - DAG(s) dict_keys(['etl_dag']) retrieved from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:32:27.442+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:27.442+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-12-17T04:32:27.496+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:27.496+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-12-17T04:32:27.527+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:27.527+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-12-17T04:32:27.528+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:27.528+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-12-17T04:32:27.586+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:27.585+0000] {dag.py:2963} INFO - Creating ORM DAG for etl_dag
+[2025-12-17T04:32:27.636+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:27.635+0000] {dag.py:3722} INFO - Setting next_dagrun for etl_dag to 2025-12-16T00:00:00+00:00, run_after=2025-12-17T00:00:00+00:00
+[2025-12-17T04:32:27.721+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/my_first_dag.py took 2.450 seconds
+[2025-12-17T04:32:45.356+0000] {processor.py:157} INFO - Started process (PID=73) to work on /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:32:45.373+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/my_first_dag.py for tasks to queue
+[2025-12-17T04:32:45.380+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:45.380+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:32:45.537+0000] {processor.py:839} INFO - DAG(s) dict_keys(['etl_dag']) retrieved from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:32:45.631+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:45.630+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-12-17T04:32:45.804+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:32:45.803+0000] {dag.py:3722} INFO - Setting next_dagrun for etl_dag to 2025-12-16T00:00:00+00:00, run_after=2025-12-17T00:00:00+00:00
+[2025-12-17T04:32:46.036+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/my_first_dag.py took 0.712 seconds
+[2025-12-17T04:33:16.598+0000] {processor.py:157} INFO - Started process (PID=81) to work on /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:33:16.646+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/my_first_dag.py for tasks to queue
+[2025-12-17T04:33:16.682+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:33:16.681+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:33:17.014+0000] {processor.py:839} INFO - DAG(s) dict_keys(['etl_dag']) retrieved from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:33:19.036+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:33:19.035+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-12-17T04:33:19.565+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:33:19.565+0000] {dag.py:3722} INFO - Setting next_dagrun for etl_dag to 2025-12-16T00:00:00+00:00, run_after=2025-12-17T00:00:00+00:00
+[2025-12-17T04:33:19.697+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/my_first_dag.py took 3.345 seconds
+[2025-12-17T04:34:06.187+0000] {processor.py:157} INFO - Started process (PID=82) to work on /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:34:06.274+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/my_first_dag.py for tasks to queue
+[2025-12-17T04:34:06.605+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:34:06.336+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:34:11.992+0000] {processor.py:839} INFO - DAG(s) dict_keys(['etl_dag']) retrieved from /opt/airflow/dags/my_first_dag.py
+[2025-12-17T04:34:20.751+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:34:20.741+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-12-17T04:34:21.068+0000] {logging_mixin.py:154} INFO - [2025-12-17T04:34:21.068+0000] {dag.py:3722} INFO - Setting next_dagrun for etl_dag to 2025-12-16T00:00:00+00:00, run_after=2025-12-17T00:00:00+00:00
+[2025-12-17T04:34:21.305+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/my_first_dag.py took 15.666 seconds
